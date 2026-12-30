@@ -4,7 +4,9 @@
 
 ## Spielen
 
-`Pool Billard.html` herunterladen und doppelklicken. Die Datei enthält das ganze Spiel und läuft ohne Installation und ohne Internet, auch direkt ab USB Stick. Empfohlen ist ein aktueller Browser wie Edge oder Chrome.
+**Online:** https://mgrunig.github.io/PoolBillard/
+
+**Ohne Internet:** `Pool Billard.html` herunterladen und doppelklicken. Die Datei enthält das ganze Spiel und läuft ohne Installation und ohne Internet, auch direkt ab USB Stick. Empfohlen ist ein aktueller Browser wie Edge oder Chrome.
 
 ## Bedienung
 
